@@ -27,3 +27,5 @@ dist-ssr
 # Temporary test captures
 test_*.png
 dom_dump.txt
+
+.vercel

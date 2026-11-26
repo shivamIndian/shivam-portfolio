@@ -334,7 +334,7 @@ export function App() {
             <div className="brand-monogram-emblem">{profile.shortName}</div>
             <div className="brand-title-meta">
               <span className="brand-main-name">Shivam Sharma</span>
-              <span className="brand-sub-badge">Backend & AI Architect</span>
+              <span className="brand-sub-badge">Full-Stack & AI Architect</span>
             </div>
           </a>
 
@@ -446,23 +446,23 @@ export function App() {
           <div className="hero-status-ribbon">
             <div className="status-capsule-item">
               <span className="status-pulse-dot" />
-              <span className="status-badge-full">AVAILABLE FOR REMOTE & FREELANCE OPPORTUNITIES</span>
-              <span className="status-badge-short">AVAILABLE FOR REMOTE ROLES</span>
+              <span className="status-badge-full">{profile.availabilityBadge}</span>
+              <span className="status-badge-short">{profile.availabilityBadgeShort}</span>
             </div>
             <div className="status-capsule-item" style={{ background: 'var(--bg-card-subtle)', borderColor: 'var(--border-subtle)', color: 'var(--text-body)' }}>
               <Icon name="map-pin" size={12} />
-              <span>Noida / NCR · Open to Global Remote</span>
+              <span>Noida / NCR · Open to Full-Time & Relocation</span>
             </div>
             <div className="status-capsule-item" style={{ background: 'var(--bg-card-subtle)', borderColor: 'var(--border-subtle)', color: 'var(--text-body)' }}>
               <Icon name="terminal" size={12} />
-              <span>6 YOE Overall · 4+ YOE Node.js</span>
+              <span>5.3 Years Experience · 4+ YOE Full-Stack</span>
             </div>
           </div>
 
           <div className="hero-asymmetric-grid">
             {/* Left Column: Authoritative Editorial Copy */}
             <div className="hero-editorial-copy">
-              <div className="hero-pre-headline">Senior Backend & AI Systems Specialist</div>
+              <div className="hero-pre-headline">Senior Full-Stack & AI Systems Engineer</div>
 
               <h1 className="hero-main-title serif-heading">
                 Hi, I'm <span className="gradient-title-text italic-serif">Shivam Sharma</span>
@@ -535,7 +535,7 @@ export function App() {
                 <div className="architect-inner-canvas">
                   <img
                     src={profile.photoUrl}
-                    alt="Shivam Sharma — Senior Backend & AI Systems Software Engineer"
+                    alt="Shivam Sharma — Senior Full-Stack & AI Systems Software Engineer"
                     className="architect-portrait-img"
                     loading="eager"
                   />
@@ -547,8 +547,8 @@ export function App() {
                     <Icon name="server" size={18} />
                   </div>
                   <div className="chip-telemetry-text">
-                    <strong>Node.js & AI Systems</strong>
-                    <span>Distributed Event Architecture</span>
+                    <strong>React, Node.js & AI</strong>
+                    <span>End-to-End Full-Stack Architecture</span>
                   </div>
                 </div>
 
@@ -557,7 +557,7 @@ export function App() {
                     <Icon name="cpu" size={18} />
                   </div>
                   <div className="chip-telemetry-text">
-                    <strong>6 YOE Software Engineering</strong>
+                    <strong>5.3 Years Experience</strong>
                     <span>High-Availability & Zero-Downtime</span>
                   </div>
                 </div>
@@ -591,7 +591,7 @@ export function App() {
                   <span>SYSTEM ARCHITECTURE BLUEPRINT</span>
                 </div>
                 <h3 className="serif-heading">
-                  How I Engineer <span className="gradient-title-text">Scalable Backend Pipelines</span>
+                  How I Engineer <span className="gradient-title-text">Scalable Full-Stack Systems</span>
                 </h3>
               </div>
               <p>
@@ -816,8 +816,8 @@ export function App() {
                 Specialized <span className="gradient-title-text">Skills & Frameworks</span>
               </h2>
               <p>
-                A rigorous foundation in backend scalability, concurrent systems, asynchronous
-                queues, modern frontend architecture, and cutting-edge agentic AI engineering.
+                A rigorous foundation in full-stack architecture, backend scalability, concurrent systems,
+                asynchronous queues, modern frontend engineering, and cutting-edge agentic AI.
               </p>
             </div>
 
@@ -859,14 +859,14 @@ export function App() {
                 <span>03 / PROFESSIONAL PROFILE</span>
               </div>
               <h3 className="serif-heading">
-                Engineering reliable backends for products that need to{' '}
+                Engineering reliable full-stack systems for products that need to{' '}
                 <span className="gradient-title-text">scale predictably.</span>
               </h3>
 
               <p className="about-body-paragraph">{profile.summary}</p>
 
               <p className="about-body-paragraph">
-                Over the past 6 years, my core focus has been solving complex engineering problems:
+                Over the past 5.3 years, my core focus has been solving complex engineering problems:
                 designing resilient microservice boundaries, optimizing relational data schemas to
                 prevent race conditions under peak traffic, and implementing asynchronous job
                 processing pipelines using Redis, BullMQ, and RabbitMQ.
@@ -1029,7 +1029,7 @@ export function App() {
                 </h2>
 
                 <p>
-                  I'm open to remote opportunities, freelance projects, and interesting engineering
+                  I'm open to full-time full-stack engineering roles and impactful technical
                   challenges. Let's connect and build something valuable.
                 </p>
 
@@ -1133,7 +1133,7 @@ export function App() {
                       id="contact-subject"
                       type="text"
                       className="field-input"
-                      placeholder="Backend Engineering / Freelance Project"
+                      placeholder="Full-Stack Engineering / Product Role"
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     />

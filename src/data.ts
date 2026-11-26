@@ -38,34 +38,35 @@ export interface MetricItem {
 export const profile = {
   name: 'Shivam Sharma',
   shortName: 'SS',
-  professionalTitle: 'Backend-Focused Software Engineer | Node.js | TypeScript | AI Systems',
-  availabilityBadge: 'AVAILABLE FOR REMOTE & FREELANCE OPPORTUNITIES',
+  professionalTitle: 'Full-Stack Software Engineer | React | Node.js | TypeScript | AI Systems',
+  availabilityBadge: 'OPEN TO FULL-TIME & FULL-STACK ROLES',
+  availabilityBadgeShort: 'OPEN TO FULL-TIME ROLES',
   heroHeading: "Hi, I'm Shivam Sharma",
-  heroTitle: 'Backend Engineer building scalable applications and AI-powered systems.',
+  heroTitle: 'Full-Stack Engineer building scalable web applications and AI-powered systems.',
   heroDescription:
-    'I design and develop reliable backend architectures, intelligent automation platforms, and modern web applications using Node.js, TypeScript, cloud technologies, and AI.',
+    'I design and develop end-to-end full-stack architectures, modern web applications, and intelligent automation platforms using React, Node.js, TypeScript, cloud technologies, and AI.',
   summary:
-    'I am a Software Engineer with 6 years of overall experience and 4+ years of hands-on experience in Node.js backend development. I specialize in building scalable backend applications, REST APIs, distributed systems, AI-powered applications, and modern web platforms. My primary expertise includes Node.js, Express.js, NestJS, TypeScript, PostgreSQL, MongoDB, Redis, Kafka, BullMQ, React, AWS, and Docker. I enjoy solving complex engineering problems, designing scalable architectures, improving application performance, and building reliable software products.',
-  location: 'Noida, India · Open to Remote & Global Relocation',
+    'I am a Full-Stack Software Engineer with 5.3 years of experience and 4+ years of hands-on experience building production web applications with React, Node.js, and TypeScript. I specialize in architecting end-to-end full-stack platforms, responsive frontend interfaces, scalable REST/GraphQL APIs, distributed systems, and AI-powered applications. My primary expertise includes React, Next.js, Node.js, Express.js, NestJS, TypeScript, PostgreSQL, MongoDB, Redis, Kafka, BullMQ, AWS, and Docker. I enjoy solving complex engineering problems, designing scalable architectures, improving application performance, and delivering reliable software products.',
+  location: 'Noida, India · Open to Full-Time & Global Relocation',
   email: '333sshivam333@gmail.com',
   github: 'https://github.com/shivamIndian',
   linkedin: 'https://www.linkedin.com/in/shivam-dev-in/',
   resumeUrl: '/shivam-sharma-resume.pdf',
   photoUrl: '/shivam-profile.png',
-  yearsOverall: '6',
+  yearsOverall: '5.3',
   yearsNode: '4+',
 };
 
 export const metrics: MetricItem[] = [
   {
-    value: '6 Years',
-    label: 'Overall Experience',
-    sublabel: 'Full-stack & software engineering',
+    value: '5.3 Years',
+    label: 'Experience',
+    sublabel: 'Full-stack software engineering',
   },
   {
     value: '4+ Years',
-    label: 'Node.js Backend',
-    sublabel: 'High-throughput APIs & services',
+    label: 'Full-Stack & Node.js',
+    sublabel: 'End-to-end apps & high-throughput APIs',
   },
   {
     value: '3',
@@ -74,8 +75,8 @@ export const metrics: MetricItem[] = [
   },
   {
     value: 'Multiple',
-    label: 'Backend & AI Tech',
-    sublabel: 'Distributed queues & LLM pipelines',
+    label: 'Full-Stack & AI Tech',
+    sublabel: 'React, distributed queues & LLM pipelines',
   },
 ];
 
