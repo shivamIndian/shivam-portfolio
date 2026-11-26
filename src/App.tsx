@@ -455,7 +455,7 @@ export function App() {
             </div>
             <div className="status-capsule-item" style={{ background: 'var(--bg-card-subtle)', borderColor: 'var(--border-subtle)', color: 'var(--text-body)' }}>
               <Icon name="terminal" size={12} />
-              <span>5.3 Years Experience · 4+ YOE Full-Stack</span>
+              <span>5.3 Years Experience</span>
             </div>
           </div>
 
