@@ -1004,7 +1004,20 @@ export function App() {
                   {certifications.map((cert, cIdx) => (
                     <li key={cIdx} className="cert-strip-item">
                       <span>{cert.name}</span>
-                      <span>{cert.issuer}</span>
+                      {cert.url ? (
+                        <a
+                          href={cert.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="cert-verify-link"
+                          title={`Verify ${cert.name}`}
+                        >
+                          <span>{cert.issuer}</span>
+                          <Icon name="arrow-up-right" size={12} />
+                        </a>
+                      ) : (
+                        <span>{cert.issuer}</span>
+                      )}
                     </li>
                   ))}
                 </ul>

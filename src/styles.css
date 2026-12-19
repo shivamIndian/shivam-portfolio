@@ -1686,6 +1686,30 @@ button {
   color: var(--text-muted);
 }
 
+.cert-verify-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.cert-verify-link:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+  text-decoration: underline;
+}
+
+.cert-verify-link span {
+  color: inherit !important;
+  font-weight: inherit !important;
+}
+
 /* ==========================================================================
    CONTACT SECTION
    ========================================================================== */

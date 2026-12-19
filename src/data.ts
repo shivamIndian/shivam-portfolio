@@ -29,6 +29,12 @@ export interface ExperienceItem {
   tags: string[];
 }
 
+export interface CertificationItem {
+  name: string;
+  issuer: string;
+  url?: string;
+}
+
 export interface MetricItem {
   value: string;
   label: string;
@@ -178,7 +184,7 @@ export const skillCategories: SkillCategory[] = [
     category: 'Backend',
     title: 'Core Backend & API Engineering',
     description: 'High-performance microservices, REST/GraphQL APIs, and server architecture.',
-    skills: ['Node.js', 'Express.js', 'NestJS', 'TypeScript', 'JavaScript', 'REST APIs', 'GraphQL'],
+    skills: ['Node.js', 'Express.js', 'NestJS', 'Fastify', 'TypeScript', 'JavaScript', 'REST APIs', 'GraphQL'],
   },
   {
     category: 'Frontend',
@@ -196,19 +202,19 @@ export const skillCategories: SkillCategory[] = [
     category: 'Message Queues',
     title: 'Queues & Distributed Systems',
     description: 'Event-driven streaming, asynchronous job pipelines, and worker topologies.',
-    skills: ['Kafka', 'RabbitMQ', 'BullMQ', 'Microservices'],
+    skills: ['Kafka', 'RabbitMQ', 'BullMQ', 'AWS SQS/SNS', 'Microservices'],
   },
   {
     category: 'AI Engineering',
     title: 'AI Platforms & Agentic Systems',
     description: 'Autonomous multi-agent orchestration, HITL workflows, and LLM integrations.',
-    skills: ['OpenAI API', 'GPT-4o', 'LangGraph', 'AI Agents', 'RAG'],
+    skills: ['OpenAI API', 'Claude API', 'GPT-4o', 'LangGraph', 'AI Agents', 'RAG', 'Vector DBs'],
   },
   {
     category: 'Cloud & DevOps',
     title: 'Cloud Infrastructure & Delivery',
-    description: 'Container orchestration, CI/CD pipelines, and cloud platform management.',
-    skills: ['AWS', 'Docker', 'Kubernetes', 'GitHub Actions', 'CI/CD'],
+    description: 'Serverless architectures, container orchestration, CI/CD pipelines, and cloud platforms.',
+    skills: ['AWS Lambda', 'API Gateway', 'AWS EC2/S3/RDS', 'Docker', 'Kubernetes', 'GitHub Actions', 'CI/CD'],
   },
 ];
 
@@ -278,8 +284,17 @@ export const education = {
   period: 'Jun 2015 — May 2018',
 };
 
-export const certifications = [
-  { name: 'Google Certified in AI', issuer: 'Coursera' },
+export const certifications: CertificationItem[] = [
+  {
+    name: 'AWS Knowledge: Serverless — Training Badge',
+    issuer: 'Amazon Web Services · Credly',
+    url: 'https://www.credly.com/badges/62f324fc-8a57-4724-b211-57531fae70b2/public_url',
+  },
+  {
+    name: 'Google Certified in AI',
+    issuer: 'Coursera',
+    url: 'https://www.coursera.org/account/accomplishments/verify/K0WQATG0XGOT?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course',
+  },
   { name: 'Infosys Certified in JavaScript', issuer: 'Infosys' },
   { name: 'Infosys Certified in React.js', issuer: 'Infosys' },
   { name: 'Google Certified in SEO', issuer: 'Coursera' },
