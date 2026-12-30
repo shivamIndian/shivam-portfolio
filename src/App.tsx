@@ -455,7 +455,7 @@ export function App() {
             </div>
             <div className="status-capsule-item" style={{ background: 'var(--bg-card-subtle)', borderColor: 'var(--border-subtle)', color: 'var(--text-body)' }}>
               <Icon name="terminal" size={12} />
-              <span>5.3 Years Experience</span>
+              <span>5+ Years Experience</span>
             </div>
           </div>
 
@@ -557,7 +557,7 @@ export function App() {
                     <Icon name="cpu" size={18} />
                   </div>
                   <div className="chip-telemetry-text">
-                    <strong>5.3 Years Experience</strong>
+                    <strong>5+ Years Experience</strong>
                     <span>High-Availability & Zero-Downtime</span>
                   </div>
                 </div>
@@ -866,7 +866,7 @@ export function App() {
               <p className="about-body-paragraph">{profile.summary}</p>
 
               <p className="about-body-paragraph">
-                Over the past 5.3 years, my core focus has been solving complex engineering problems:
+                Over the past 5+ years, my core focus has been solving complex engineering problems:
                 designing resilient microservice boundaries, optimizing relational data schemas to
                 prevent race conditions under peak traffic, and implementing asynchronous job
                 processing pipelines using Redis, BullMQ, and RabbitMQ.

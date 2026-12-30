@@ -52,27 +52,22 @@ export const profile = {
   heroDescription:
     'I design and develop end-to-end full-stack architectures, modern web applications, and intelligent automation platforms using React, Node.js, TypeScript, cloud technologies, and AI.',
   summary:
-    'I am a Full-Stack Software Engineer with 5.3 years of experience and 4+ years of hands-on experience building production web applications with React, Node.js, and TypeScript. I specialize in architecting end-to-end full-stack platforms, responsive frontend interfaces, scalable REST/GraphQL APIs, distributed systems, and AI-powered applications. My primary expertise includes React, Next.js, Node.js, Express.js, NestJS, TypeScript, PostgreSQL, MongoDB, Redis, Kafka, BullMQ, AWS, and Docker. I enjoy solving complex engineering problems, designing scalable architectures, improving application performance, and delivering reliable software products.',
+    'I am a Full-Stack Software Engineer with 5+ years of hands-on experience building production web applications with React, Node.js, and TypeScript. I specialize in architecting end-to-end full-stack platforms, responsive frontend interfaces, scalable REST/GraphQL APIs, distributed systems, and AI-powered applications. My primary expertise includes React, Next.js, Node.js, Express.js, NestJS, TypeScript, PostgreSQL, MongoDB, Redis, Kafka, BullMQ, AWS, and Docker. I enjoy solving complex engineering problems, designing scalable architectures, improving application performance, and delivering reliable software products.',
   location: 'Noida, India · Open to Full-Time & Global Relocation',
   email: '333sshivam333@gmail.com',
   github: 'https://github.com/shivamIndian',
   linkedin: 'https://www.linkedin.com/in/shivam-dev-in/',
   resumeUrl: '/shivam-sharma-resume.pdf',
   photoUrl: '/shivam-profile.png',
-  yearsOverall: '5.3',
-  yearsNode: '4+',
+  yearsOverall: '5+',
+  yearsNode: '5+',
 };
 
 export const metrics: MetricItem[] = [
   {
-    value: '5.3 Years',
+    value: '5+ Years',
     label: 'Experience',
-    sublabel: 'Full-stack software engineering',
-  },
-  {
-    value: '4+ Years',
-    label: 'Full-Stack & Node.js',
-    sublabel: 'End-to-end apps & high-throughput APIs',
+    sublabel: 'Full-stack React, Node.js & high-throughput APIs',
   },
   {
     value: '3',
